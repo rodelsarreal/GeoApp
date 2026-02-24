@@ -1,0 +1,25 @@
+{
+  "development": {
+   "username": "root",
+    "password": "",
+    "database": "geoapi_db",
+    "host": "localhost",
+    "dialect": "mysql",
+    "dialectOptions": {
+        "ssl": false
+    },
+    "logging": false
+  },
+
+  "production": {
+   "username": "root",
+    "password": "",
+    "database": "geoapi_db",
+    "host": "localhost",
+    "dialect": "mysql",
+    "dialectOptions": {
+        "ssl": false
+    },
+    "logging": false
+  }
+}
